@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheetah Math Dash</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="cheetah-lane">
+        <img src="assets/images/cheetah.png" alt="Cheetah" class="cheetah-run" id="cheetahRun"/>
+        <div class="progress"><div class="bar" id="bar"></div></div>
+      </div>
+      <h1>Cheetah Math Dash</h1>
+      <p class="subtitle">3rd grade practice • addition • subtraction • multiplication • division</p>
+    </header>
+
+    <main>
+      <div class="card">
+        <div class="status">
+          <div>Q <span id="qNum">1</span>/<span id="qTotal">10</span></div>
+          <div>Score: <span id="score">0</span></div>
+          <div>Streak: <span id="streak">0</span> 🔥</div>
+          <div>
+            Mode:
+            <select id="mode">
+              <option value="mix" selected>Mixed</option>
+              <option value="add">Addition</option>
+              <option value="sub">Subtraction</option>
+              <option value="mul">Multiplication</option>
+              <option value="div">Division</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="question" class="question">2 + 2 = ?</div>
+        <div id="choices" class="choices"></div>
+
+        <div class="controls">
+          <button id="next" class="button" disabled>Next</button>
+          <button id="restart" class="ghost">Restart</button>
+        </div>
+      </div>
+
+      <div class="card hint">
+        <img src="assets/images/animals_cartoon.png" alt="Friends" />
+        <p>Tip: Use skip-counting and number bonds! 😺</p>
+      </div>
+    </main>
+  </div>
+
+  <audio id="snd-correct" src="assets/sounds/correct.wav" preload="auto"></audio>
+  <audio id="snd-wrong" src="assets/sounds/wrong.wav" preload="auto"></audio>
+
+  <div id="confetti"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
